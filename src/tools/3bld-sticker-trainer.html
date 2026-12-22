@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Adapted from https://github.com/VinEdw/3bld-lettering-scheme-trainer -->
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>3BLD Lettering Scheme Trainer - stackotter</title>
+        <style>
+            :root {
+                font-family: sans-serif;
+            }
+
+            body {
+                width: max(80ch, 480px);
+                margin: auto;
+            }
+
+            p {
+                line-height: 1.25rem;
+            }
+
+            form {
+                text-align: center;
+            }
+
+            #canvasContainer {
+                position: relative;
+                margin: auto;
+                width: fit-content
+            }
+
+            canvas {
+                background: #eeeeee;
+                display: block;
+                margin-top: 2rem;
+            }
+
+            #streakCounter {
+                position: absolute;
+                bottom: 0.5rem;
+                left: 0.5rem;
+            }
+
+            #answer {
+                position: absolute;
+                left: 50%;
+                top: 112px;
+                transform: translate(-50%, -50%);
+                font-weight: bold;
+                font-size: 2.5rem;
+            }
+
+            #hint {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>3BLD Lettering Scheme Trainer</h1>
+        <p>This trainer is for the <a href="https://www.speedsolving.com/wiki/index.php/Speffz">Speffz lettering system</a>, using the letters A through X. Type the letter that corresponds with the displayed piece's top face to begin.</p>
+        <p>This tool was adapted from VinEdw's <a href="https://github.com/VinEdw/3bld-lettering-scheme-trainer">3bld-lettering-scheme-trainer</a> project. I made it easier to input answers, fixed a few bugs, introduced a way to view the answer, and cleaned up the UI slightly. The rendering code is all VinEdw's.</p>
+        <form>
+            <input id="cornersOption" type="radio" name="testingOptions" value="corners">
+            <label for="cornersOption">Corners</label>
+            <input id="edgesOption" type="radio" name="testingOptions" value="edges">
+            <label for="edgesOption">Edges</label>
+            <input id="bothOption" type="radio" name="testingOptions" value="both" checked>
+            <label for="bothOption">Both</label>
+        </form>
+        <div id="canvasContainer">
+            <canvas id= "myCanvas"></canvas>
+            <span id="streakCounter"></span>
+            <span id="answer"></span>
+        </div>
+        <p id="hint"><i>Hold shift to reveal the answer.</i></p>
+    </body>
+    <script src="3bld-sticker-trainer.js"></script>
+</html>
