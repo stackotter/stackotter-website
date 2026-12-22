@@ -64,8 +64,11 @@ document.addEventListener('keydown', keyDownHandler, false);
 document.addEventListener('keyup', keyUpHandler, false);
 
 function keyDownHandler(e) {
-    let modifierPressed = e.ctrlKey || e.altKey || e.metaKey;
-    if (modifierPressed) {
+    if (e.repeat) {
+        return;
+    }
+
+    if (e.ctrlKey || e.altKey || e.metaKey) {
         return;
     }
     if (e.key === "Shift") {
