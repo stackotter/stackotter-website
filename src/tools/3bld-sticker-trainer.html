@@ -52,6 +52,13 @@
             #hint {
                 text-align: center;
             }
+
+            #loadingJS {
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+            }
         </style>
     </head>
     <body>
@@ -67,8 +74,9 @@
             <label for="bothOption">Both</label>
         </form>
         <div id="canvasContainer">
-            <canvas id= "myCanvas"></canvas>
-            <span id="streakCounter"></span>
+            <canvas id= "myCanvas" width=480 height=320></canvas>
+            <span id="loadingJS">Loading JS...</span>
+            <span id="streakCounter">Streak: 0</span>
             <span id="answer"></span>
         </div>
         <p id="hint"><i>Hold shift to reveal the answer.</i></p>

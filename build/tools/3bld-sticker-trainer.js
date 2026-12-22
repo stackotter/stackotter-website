@@ -1,6 +1,8 @@
 // Adapted from: https://github.com/VinEdw/3bld-lettering-scheme-trainer
 
-//main.js
+let loadingIndicator = document.getElementById("loadingJS");
+loadingIndicator.hidden = true;
+
 //This is the setup to draw on the canvas
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext('2d');
