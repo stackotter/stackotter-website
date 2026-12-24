@@ -47,6 +47,12 @@ Read the original source material if you dare, or a transcription of the work.
     left: calc((var(--line-number-width) + 0.4rem) * -1);
   }
 
+  @media (max-width: 45rem) {
+    #transcription pre {
+      left: 0;
+    }
+  }
+
   #transcription pre:has(> span:nth-child(10)) {
     --line-number-width: 2ch;
   }

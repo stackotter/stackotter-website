@@ -115,6 +115,12 @@
     left: calc((var(--line-number-width) + 0.4rem) * -1);
   }
 
+  @media (max-width: 45rem) {
+    #transcription pre {
+      left: 0;
+    }
+  }
+
   #transcription pre:has(> span:nth-child(10)) {
     --line-number-width: 2ch;
   }
