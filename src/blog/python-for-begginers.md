@@ -32,8 +32,8 @@ Read the original source material if you dare, or a transcription of the work.
     margin-bottom: 1rem;
   }
 
-  #transcription > p, h1, h2, h3 {
-    font-family: "Comic Sans MS", sans-serif !important;
+  #transcription > p, #transcription > h1, #transcription > h2, #transcription > h3 {
+    font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", sans-serif !important;
   }
 
   #transcription pre {
